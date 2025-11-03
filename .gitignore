@@ -1,0 +1,10 @@
+# Exclude generated videos
+*.mp4
+
+# Exclude data directory
+/data/
+
+# Local env files
+.env
+.env.*
+

@@ -1,0 +1,15 @@
+# Example configuration for Sora Agent
+
+
+video_generator:
+  api_key: ""
+  model_name: sora2-pro
+
+director_agent:
+  model_name: gpt-5-nano
+  api_key: ""
+  system_prompt: You are 
+  user_prompt: Write a prompt for a video of a cat on a motorcycle.
+examiner_agent:
+  model_name: gemini-2.5-pro
+  api_key: ""
